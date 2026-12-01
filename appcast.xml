@@ -3,6 +3,14 @@
     <channel>
         <title>Kiln</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Tue, 01 Dec 2026 11:11:36 -0500</pubDate>
+            <sparkle:version>0.1.1</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/malloyjoshua/kiln-releases/releases/download/channel/Kiln-0.1.1.zip" length="2586611" type="application/octet-stream" sparkle:edSignature="f73x2JJTc7OO5E87GtiRkHoeNtMSKmKINJagtYcA2uETMdaEozDg4zndaIhYciJs6ztNzrQZgTswmoGeAN+rCA=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Mon, 30 Nov 2026 16:39:47 -0500</pubDate>
             <sparkle:version>0.1.0</sparkle:version>
